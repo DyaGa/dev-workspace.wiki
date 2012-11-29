@@ -24,7 +24,7 @@
 * **[Contao CMS](https://contao.org/)** - [офиц. документация разработчика](https://contao.org/en/developers-guide.html), [офиц. документация пользователя](https://contao.org/en/users-guide.html), [API](http://api.contao.org/), [англояз. форум](https://community.contao.org/), [багтрекер](https://github.com/contao/core/issues).
 
 ### Веб-разработка
-* WAMP сервер: [OpenServer](http://open-server.ru/) (apache, mysql, php, ftp, sendmail, cron) - [Установка и настройка](#Локальный-веб-сервер-wamp)
+* WAMP сервер: [OpenServer](http://open-server.ru/) (apache, mysql, php, ftp, sendmail, cron) - [Установка и настройка](https://github.com/DyaGa/dev-workspace/wiki/WAMP-платформа-OpenServer.-Установка-и-настройка)
 * IDE: [Sublime Text 2](http://www.sublimetext.com/) (php, html, js, css и др.)
 * Работа с MySQL: [HeidiSQL](http://www.heidisql.com/) (уже есть в составе OpenServer)
 * Система контроля версий: [Mercurial Hg](http://mercurial.selenic.com/) (основная), [SmartGit](http://www.syntevo.com/smartgit/index.html) (для работы с Git)
