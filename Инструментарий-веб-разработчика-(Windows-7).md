@@ -26,7 +26,10 @@
 ### Веб-разработка
 * WAMP сервер: [OpenServer](http://open-server.ru/) (apache, mysql, php, ftp, sendmail, cron) - [Установка и настройка](https://github.com/DyaGa/dev-workspace/wiki/WAMP-платформа-OpenServer.-Установка-и-настройка)
 * IDE: [Sublime Text 2](http://www.sublimetext.com/) (php, html, js, css и др.)
-* Работа с MySQL: [HeidiSQL](http://www.heidisql.com/) (уже есть в составе OpenServer)
+* Работа с MySQL: 
+	* [HeidiSQL](http://www.heidisql.com/) (уже есть в составе OpenServer)
+	* [phpMyAdmin](http://www.phpmyadmin.net) (как альтернатива, работает через браузер, также присутствует в составе OpenServer)
+	* [MySQL Workbench](http://dev.mysql.com/downloads/workbench/) (проектирование базы + визуализация связей между таблицами с возможностью сохранения в PNG и другие графические форматы)
 * Система контроля версий: [Mercurial Hg](http://mercurial.selenic.com/) (основная), [SmartGit](http://www.syntevo.com/smartgit/index.html) (для работы с Git)
 * Хранение репозиториев онлайн (багтрекер): [Bitbuket](https://bitbucket.org/) (Mercurial, Git), [GitHub](https://github.com/) (Git)
 * Бекап файлов и обмен онлайн: [DropBox](https://www.dropbox.com/)
