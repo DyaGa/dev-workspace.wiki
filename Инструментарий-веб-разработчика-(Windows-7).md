@@ -1,4 +1,4 @@
-Версия документа 1.0 (29.11.2012)
+Версия документа 1.1 (16.12.2012)
 
 ### Языки программирования, библиотекти, CMS-системы, документация
 * **PHP** - [официальная документация](http://www.php.net/manual/ru/)
@@ -30,6 +30,7 @@
 	* [HeidiSQL](http://www.heidisql.com/) (уже есть в составе OpenServer)
 	* [phpMyAdmin](http://www.phpmyadmin.net) (как альтернатива, работает через браузер, также присутствует в составе OpenServer)
 	* [MySQL Workbench](http://dev.mysql.com/downloads/workbench/) (проектирование базы + визуализация связей между таблицами с возможностью сохранения в PNG и другие графические форматы)
+	* [mysql_dump_win](https://github.com/DyaGa/mysql_dump_win) - скрипты для бэкапа и восстановления базы данных проекта
 * Система контроля версий: [Mercurial Hg](http://mercurial.selenic.com/) (основная), [SmartGit](http://www.syntevo.com/smartgit/index.html) (для работы с Git)
 * Хранение репозиториев онлайн (багтрекер): [Bitbuket](https://bitbucket.org/) (Mercurial, Git), [GitHub](https://github.com/) (Git)
 * Бекап файлов и обмен онлайн: [DropBox](https://www.dropbox.com/)
