@@ -54,3 +54,4 @@
 * Виртуализация ОС: [VirtualBox](https://www.virtualbox.org/)
 * Работа с изображениями: [FastStone Image Viewer](http://www.faststone.org/FSViewerDetail.htm)
 * Работа с документами: [LibreOffice](http://ru.libreoffice.org/)
+* Спасаем зрение: [f.lux](http://stereopsis.com/flux/)
