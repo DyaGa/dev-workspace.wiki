@@ -24,3 +24,17 @@ default = https://bitbucket.org/DyaGa/project
 ```
 
 Взято отсюда: http://hgtip.com/tips/advanced/2009-10-01-configuring-user-auth-https/
+
+## Файл .hgignore
+
+### Игнорируем все файлы в папке кроме одного
+
+Например, мы хотим игнорировать все файлы в папке `system/tmp` кроме файла `.htaccess`. Для этого прописываем следующие комманды:
+
+```
+syntax: glob
+system/tmp/**
+
+syntax: regex
+^system/tmp/(?!.htaccess$)
+```
