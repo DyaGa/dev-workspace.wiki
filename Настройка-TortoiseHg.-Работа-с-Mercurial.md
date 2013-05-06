@@ -38,3 +38,12 @@ system/tmp/**
 syntax: regex
 ^system/tmp/(?!.htaccess$)
 ```
+
+### Игнорируем только файлы с определенным расширением
+
+Например, необходимо игнорировать только изображения в папке `files/images` и во всех ее подпапках. Прописываем:
+
+```
+syntax: glob
+files/images/**.{jpg,jpeg,png,gif,JPG,JPEG,PNG,GIF}
+```
