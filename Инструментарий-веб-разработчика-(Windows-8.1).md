@@ -86,9 +86,10 @@
 	* [FastStone Capture](http://www.faststone.org/FSCaptureDetail.htm) (основной);
 	* [See Through Windows](http://www.mobzystems.com/tools/seethroughwindows/);
 * Публикация скриншотов: [Gyazo](http://gyazo.com/);
-* Сжатие PNG изображений:
-	* [pngquant](http://pngquant.org/);
-	* [PNGGauntlet](http://pnggauntlet.com/) (использовать оба);
+* Сжатие изображений:
+	* [pngquant](http://pngquant.org/) (png);
+	* [PNGGauntlet](http://pnggauntlet.com/) (png);
+	* [Kraken.io](https://kraken.io/web-interface) (jpg, png);
 * Сжатие JS:
 	* [UglifyJS](https://github.com/mishoo/UglifyJS) (необходимо установить [nodejs](http://nodejs.org/));
 * Сжатие CSS: 
